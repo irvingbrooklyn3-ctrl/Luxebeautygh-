@@ -7,7 +7,7 @@
   Add verified product image URLs in the image field when available.
 */
 const PRODUCTS = [
-  {"id":"lattafa-asad","name":"Asad","brand":"Lattafa","category":"Men's","price":380,"size":"100ml","tag":"Bestseller","description":"A bold, warm Eau de Parfum with a spicy, confident character.","image":""},
+  {"id":"lattafa-asad","name":"Asad","brand":"Lattafa","category":"Men's","price":380,"size":"100ml","tag":"Bestseller","description":"A bold, warm Eau de Parfum with a spicy, confident character.",""image": "https://www.justmylook.com/cdn/shop/files/LAT0002.png?v=1758900965"":""},
   {"id":"lattafa-fakhar-black","name":"Fakhar Black","brand":"Lattafa","category":"Men's","price":330,"size":"100ml","tag":"Popular","description":"A polished aromatic fragrance for everyday and evening wear.","image":""},
   {"id":"lattafa-ramz-silver","name":"Ramz Silver","brand":"Lattafa","category":"Men's","price":300,"size":"100ml","tag":"Everyday","description":"A sweet, fresh-leaning fragrance with an expressive presence.","image":""},
   {"id":"lattafa-oud-mood","name":"Oud Mood","brand":"Lattafa","category":"Men's","price":380,"size":"100ml","tag":"Classic","description":"A warm, rich fragrance for those who enjoy deeper scent profiles.","image":""},
