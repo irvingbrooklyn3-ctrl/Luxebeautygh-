@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Shop luxury men's, women's and unisex fragrances at LUXE BEAUTY GH. Order conveniently through WhatsApp in Ghana.">
+  <title>LUXE BEAUTY GH | Luxury Fragrances</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="announcement">
+    DISCOVER YOUR SIGNATURE SCENT <span>✦</span> GHANA
+  </div>
+
+  <header class="site-header">
+    <a href="#home" class="brand">
+      <span class="brand-mark">L</span>
+      <span>LUXE BEAUTY <small>GH</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      ☰
+    </button>
+
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchFocus" aria-label="Search">⌕</button>
+      <button class="cart-trigger" id="cartOpen">
+        Bag <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ART OF FRAGRANCE</p>
+
+        <h1>
+          Leave a little<br>
+          <em>luxury</em> wherever<br>
+          you go.
+        </h1>
+
+        <p class="hero-text">
+          Discover fragrances that speak before you do.
+          Find the scent that feels unmistakably yours.
+        </p>
+
+        <a href="#shop" class="button button-gold">
+          EXPLORE COLLECTION <span>↗</span>
+        </a>
+
+        <div class="hero-note">
+          <span class="gold-line"></span>
+          CURATED SCENTS. TIMELESS IMPRESSIONS.
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+
+        <div class="hero-stamp">
+          YOUR<br>
+          <b>SIGNATURE</b><br>
+          SCENT
+        </div>
+
+        <div class="hero-caption">
+          THE LUXE EDITION
+          <span>01 / 03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="trust-strip">
+      <div><b>✦</b> Carefully selected fragrances</div>
+      <div><b>✦</b> Easy WhatsApp ordering</div>
+      <div><b>✦</b> Ghana-based service</div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="section collections" id="collections">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR FRAGRANCE</p>
+          <h2>Shop by <em>collection</em></h2>
+        </div>
+
+        <p>Every scent tells a story. Which one is yours?</p>
+      </div>
+
+      <div class="collection-grid">
+
+        <a href="#shop" class="collection-card men" data-category-link="Men's">
+          <span>01 / THE GENTLEMAN</span>
+          <h3>For Him</h3>
+          <b>SHOP MEN'S ↗</b>
+        </a>
+
+        <a href="#shop" class="collection-card women" data-category-link="Women's">
+          <span>02 / THE MUSE</span>
+          <h3>For Her</h3>
+          <b>SHOP WOMEN'S ↗</b>
+        </a>
+
+        <a href="#shop" class="collection-card unisex" data-category-link="Unisex">
+          <span>03 / NO RULES</span>
+          <h3>Unisex</h3>
+          <b>SHOP UNISEX ↗</b>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="section shop-section" id="shop">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE FRAGRANCE WARDROBE</p>
+          <h2>Discover the <em>collection</em></h2>
+        </div>
+
+        <p>Beautiful fragrances for every mood and moment.</p>
+      </div>
+
+      <div class="shop-tools">
+
+        <label class="search-box">
+          <span>⌕</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search perfumes..."
+            aria-label="Search perfumes">
+        </label>
+
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All scents</button>
+          <button class="filter" data-filter="Men's">Men</button>
+          <button class="filter" data-filter="Women's">Women</button>
+          <button class="filter" data-filter="Unisex">Unisex</button>
+        </div>
+
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="az">Name: A to Z</option>
+        </select>
+
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+      <p class="empty-state" id="emptyState" hidden>
+        No fragrances match your search. Try another name or category.
+      </p>
+
+    </section>
+
+    <!-- EDITORIAL -->
+    <section class="editorial">
+      <div class="editorial-photo"></div>
+
+      <div class="editorial-copy">
+        <p class="eyebrow">MORE THAN A FRAGRANCE</p>
+
+        <h2>
+          Make every<br>
+          entrance <em>count.</em>
+        </h2>
+
+        <p>
+          The right fragrance becomes part of your presence.
+          Explore distinctive scents and beautiful bottles
+          worth remembering.
+        </p>
+
+        <a href="#shop" class="text-link">
+          FIND YOUR SIGNATURE SCENT ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <p class="eyebrow">THE LUXE BEAUTY GH PROMISE</p>
+
+      <h2>
+        Luxury should feel<br>
+        <em>effortless.</em>
+      </h2>
+
+      <p>
+        Welcome to LUXE BEAUTY GH, where fragrance meets
+        elegance. We make discovering your next favourite
+        perfume simple. Browse our collections, choose your
+        fragrance and order directly through WhatsApp.
+      </p>
+
+      <p class="founder-name">
+        FOUNDED BY IRVEN BROOKLYN
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+
+    <div class="footer-main">
+
+      <div>
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-mark">L</span>
+          <span>LUXE BEAUTY <small>GH</small></span>
+        </a>
+
+        <p>
+          Fragrance, elevated.<br>
+          Discover a scent that feels like you.
+        </p>
+      </div>
+
+      <div>
+        <h4>EXPLORE</h4>
+        <a href="#shop">All fragrances</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">Our story</a>
+      </div>
+
+      <div>
+        <h4>CONTACT</h4>
+        <a href="https://wa.me/233536405605" target="_blank" rel="noopener">
+          WhatsApp: +233 53 640 5605
+        </a>
+        <span>Ghana</span>
+      </div>
+
+      <div>
+        <h4>ORDER WITH CONFIDENCE</h4>
+        <p>
+          Orders are confirmed personally on WhatsApp.
+          Availability, delivery and payment details
+          are confirmed before your order is completed.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> LUXE BEAUTY GH.</span>
+      <span>MADE FOR YOUR SIGNATURE.</span>
+    </div>
+
+  </footer>
+
+  <!-- CART OVERLAY -->
+  <div class="overlay" id="cartOverlay"></div>
+
+  <!-- SHOPPING CART -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h3>Shopping bag</h3>
+      </div>
+
+      <button class="close-btn" id="cartClose" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-bottom">
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <b id="cartSubtotal">GH₵0.00</b>
+      </div>
+
+      <p>Delivery and final availability will be confirmed on WhatsApp.</p>
+
+      <button class="button button-gold full" id="checkoutBtn">
+        ORDER ON WHATSAPP ↗
+      </button>
+
+      <button class="continue-btn" id="continueShopping">
+        Continue shopping
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- PRODUCT DETAILS MODAL -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+
+    <div class="product-modal">
+      <button class="close-btn modal-close" id="modalClose" aria-label="Close product details">
+        ×
+      </button>
+
+      <div id="modalContent"></div>
+    </div>
+
+  </div>
+
+  <!-- WEBSITE SCRIPTS -->
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
